@@ -1,0 +1,14 @@
+{
+  "name": "ikonex-sms",
+  "version": "1.0.0",
+  "description": "Ikonex Academy Student Management System",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "migrate": "cd backend && npm run migrate",
+    "seed": "cd backend && npm run seed",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}
